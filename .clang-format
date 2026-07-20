@@ -1,0 +1,46 @@
+AlignAfterOpenBracket: Align  # Align content after an open bracket
+AlignConsecutiveMacros: true  # Align consecutive macro definitions
+AlignConsecutiveAssignments: false  # Do not align consecutive assignment statements
+AlignConsecutiveDeclarations: false  # Do not align consecutive declarations
+AlignEscapedNewlines: Right  # Align escaped newlines to the right
+AlignOperands: true  # Align operands in expressions vertically
+AlignTrailingComments: true  # Align trailing comments in columns
+AllowAllArgumentsOnNextLine: true  # Allow all function arguments to wrap to the next line
+AllowAllConstructorInitializersOnNextLine: true  # Allow all constructor initializers on the next line
+AllowAllParametersOfDeclarationOnNextLine: true  # Allow all declaration parameters on the next line
+AllowShortBlocksOnASingleLine: false  # Disallow short blocks on a single line
+AllowShortCaseLabelsOnASingleLine: true  # Allow short case labels on one line
+AllowShortFunctionsOnASingleLine: Empty  # Only allow empty short functions on a single line
+AllowShortIfStatementsOnASingleLine: Never  # Never allow short if-statements on one line
+AllowShortLambdasOnASingleLine: Inline  # Allow short lambdas inline
+AllowShortLoopsOnASingleLine: true  # Allow short loops on a single line
+AlwaysBreakBeforeMultilineStrings: false  # Do not force line break before multiline strings
+AlwaysBreakTemplateDeclarations: Yes  # Always break template declarations across lines
+BinPackArguments: false  # Disable bin-packing of function arguments
+BinPackParameters: false  # Disable bin-packing of parameters
+BreakBeforeBraces: Allman  # Place opening braces on a new line (Allman style)
+BreakConstructorInitializers: BeforeComma  # Break constructor initializer list before commas
+BreakInheritanceList: BeforeComma  # Break inheritance lists before commas
+FixNamespaceComments: true  # Fix and maintain namespace closing comments
+IncludeBlocks: Preserve  # Preserve grouping of include blocks
+IndentCaseLabels: true  # Indent case labels inside switch statements
+SortIncludes: true  # Sort include directives
+SpaceAfterCStyleCast: false  # Do not insert space after C-style casts
+SpaceAfterLogicalNot: false  # Do not insert space after logical not operator
+SpaceAfterTemplateKeyword: false  # Do not insert space after 'template' keyword
+SpaceBeforeAssignmentOperators: true  # Insert space before assignment operators
+Cpp11BracedListStyle: true  # Use C++11 braced list formatting
+SpaceBeforeParens: ControlStatements  # Add space before parentheses in control statements
+SpaceBeforeCpp11BracedList: true  # Add space before C++11 braced lists
+SpaceBeforeCtorInitializerColon: true  # Add space before constructor initializer colon
+SpaceBeforeInheritanceColon: true  # Add space before inheritance colon
+SpaceInEmptyParentheses: false  # Do not add space inside empty parentheses
+Standard: Auto  # Automatically detect the C++ standard to use
+SpacesInAngles: false  # Do not add spaces inside angle brackets
+IndentWidth: 4  # Set indentation width to 4 spaces
+TabWidth: 4  # Set tab display width to 4 spaces
+AccessModifierOffset: -4  # Offset access modifiers (e.g., public/private) by -4
+UseTab: Never  # Do not use tab characters for indentation
+PointerAlignment: Left  # Align pointer symbol on the left (e.g., int* p)
+NamespaceIndentation: All  # Indent namespaces fully
+ColumnLimit: 120  # Set maximum line length to 120 characters
